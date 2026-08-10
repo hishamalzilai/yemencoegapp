@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "806269553263",
+    "project_id": "yemcoeg",
+    "storage_bucket": "yemcoeg.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806269553263:android:6d6530feec66d02069db9a",
+        "android_client_info": {
+          "package_name": "com.example.yemeni_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDul2Q9wEqKqmliSi9nhcKx27KmzTi_54g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
